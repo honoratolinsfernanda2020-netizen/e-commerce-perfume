@@ -1,0 +1,215 @@
+mr-button,
+mr-icon-button,
+mr-category-chip,
+mr-badge {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.mr-action {
+    display: inline-flex;
+    min-height: var(--mr-tap-size);
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: var(--mr-space-2);
+    padding: var(--mr-space-2) var(--mr-space-4);
+    border: 1px solid transparent;
+    border-radius: var(--mr-pill);
+    background: var(--mr-surface);
+    color: var(--mr-pink-dark);
+    font: 650 0.875rem/1.2 var(--mr-font-body);
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.mr-action:focus-visible {
+    outline-color: var(--mr-pink-dark);
+}
+
+.mr-action--primary,
+.mr-action--chip[aria-pressed="true"] {
+    background: var(--mr-pink);
+    color: var(--mr-white);
+}
+
+.mr-action--secondary {
+    background: var(--mr-blush);
+}
+
+.mr-action--outline,
+.mr-action--chip {
+    border-color: var(--mr-gold);
+}
+
+.mr-action--outline {
+    background: transparent;
+}
+
+.mr-action--icon {
+    width: var(--mr-tap-size);
+    padding: 0;
+}
+
+.mr-action--icon[aria-pressed="true"] {
+    background: var(--mr-blush);
+}
+
+.mr-action--icon[aria-pressed="true"] [data-name="heart"] {
+    fill: currentColor;
+}
+
+.mr-action--chip {
+    font: 600 1rem/1.2 var(--mr-font-display);
+}
+
+.mr-action:enabled:not([aria-disabled="true"]):hover {
+    box-shadow: inset 0 0 0 1px currentColor;
+}
+
+.mr-action:disabled {
+    border-color: transparent;
+    background: var(--mr-blush);
+    color: var(--mr-text);
+    cursor: not-allowed;
+}
+
+.mr-action[aria-busy="true"] {
+    cursor: progress;
+}
+
+.mr-action__spinner {
+    width: 1em;
+    height: 1em;
+    flex: none;
+    border: 2px solid currentColor;
+    border-inline-end-color: transparent;
+    border-radius: 50%;
+    animation: mr-spin 800ms linear infinite;
+}
+
+@keyframes mr-spin {
+    to { transform: rotate(1turn); }
+}
+
+.mr-badge {
+    display: inline-block;
+    padding: var(--mr-space-1) var(--mr-space-2);
+    border-radius: var(--mr-pill);
+    background: var(--mr-blush);
+    color: var(--mr-text);
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.mr-badge--highlight,
+.mr-badge--count {
+    background: var(--mr-gold);
+}
+
+.mr-badge--count {
+    min-width: 1.5rem;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.mr-badge--stock {
+    background: var(--mr-white);
+    color: var(--mr-pink-dark);
+}
+
+.mr-badge--sold-out {
+    border: 1px solid var(--mr-text);
+}
+
+mr-product-card {
+    display: flex;
+    min-width: 0;
+}
+
+.mr-product {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    padding: var(--mr-space-1);
+    border-radius: var(--mr-radius);
+    background: var(--mr-surface);
+    box-shadow: var(--mr-shadow);
+}
+
+.mr-product__media {
+    position: relative;
+    display: grid;
+    aspect-ratio: 1;
+    place-items: center;
+    overflow: hidden;
+    border-radius: calc(var(--mr-radius) - var(--mr-space-1));
+    background: radial-gradient(ellipse, var(--mr-surface), var(--mr-blush));
+}
+
+.mr-product__media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
+.mr-product__fallback {
+    max-width: 100%;
+    padding: var(--mr-space-2);
+    color: var(--mr-pink-dark);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.mr-product__favorite {
+    position: absolute;
+    top: var(--mr-space-2);
+    right: var(--mr-space-2);
+}
+
+.mr-product__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--mr-space-2);
+    padding: var(--mr-space-2);
+    overflow-wrap: anywhere;
+}
+
+.mr-product__name,
+.mr-product__price {
+    margin: 0;
+    color: var(--mr-pink-dark);
+    font: 700 clamp(1.05rem, 2.5vw, 1.45rem)/1.15 var(--mr-font-display);
+}
+
+.mr-product__description {
+    flex: 1;
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+.mr-product__name a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.mr-product__name a:hover {
+    text-decoration: underline;
+}
+
+.mr-product mr-button,
+.mr-product .mr-action--primary {
+    width: 100%;
+}
+
+.mr-product .mr-action--primary {
+    border-radius: var(--mr-space-3);
+}
+

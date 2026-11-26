@@ -1,0 +1,29 @@
+:root {
+    --mr-blush: #f3e3e8;
+    --mr-pink: #c2185b;
+    --mr-gold: #c9a14a;
+    --mr-text: #442431;
+    --mr-white: #ffffff;
+    --mr-surface: #fbf0f3;
+    --mr-pink-dark: #981143;
+    --mr-gold-text: #805d21;
+    --mr-font-display: "Cormorant Garamond", Georgia, serif;
+    --mr-font-body: Inter, system-ui, sans-serif;
+    --mr-space-1: 0.25rem;
+    --mr-space-2: 0.5rem;
+    --mr-space-3: 0.75rem;
+    --mr-space-4: 1rem;
+    --mr-space-5: 1.5rem;
+    --mr-space-6: 2rem;
+    --mr-radius: 1rem;
+    --mr-radius-lg: 1.5rem;
+    --mr-pill: 999px;
+    --mr-shadow: 0 0.35rem 1rem #44243114;
+    --mr-z-nav: 10;
+    --mr-z-skip: 20;
+    --mr-content-width: 72rem;
+    --mr-gallery-width: 52rem;
+    --mr-tap-size: 2.75rem;
+}
+
+/* Breakpoints de Bootstrap usados no layout: sm = 576px e md = 768px. */

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v11h5v-6h4v6h5V10"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 4 13a5 5 0 0 1 8-6 5 5 0 0 1 8 6l-8 8Z"/></symbol>
+  <symbol id="profile" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2Z"/></symbol>
+  <symbol id="flower" viewBox="0 0 24 24"><path d="M12 9c-6-9 6-9 0 0Zm3 3c9-6 9 6 0 0Zm-3 3c6 9-6 9 0 0Zm-3-3c-9 6-9-6 0 0Z"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="sweet" viewBox="0 0 24 24"><path d="M4 13c-2-2 0-5 3-5 1-3 4-2 5-5 1 3 4 2 5 5 3 0 5 3 3 5ZM5 13l2 8h10l2-8"/></symbol>
+  <symbol id="wood" viewBox="0 0 24 24"><path d="m12 2 5 7h-2l5 7h-6v5h-4v-5H4l5-7H7l5-7Z"/></symbol>
+  <symbol id="gem" viewBox="0 0 24 24"><path d="m3 9 4-5h10l4 5-9 11L3 9Zm0 0h18M10 4 8 9l4 11 4-11-2-5"/></symbol>
+</svg>
