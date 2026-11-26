@@ -1,0 +1,13 @@
+/.env
+/.env.*
+!/.env.example
+*.log
+/logs/
+/tmp/
+/backups/
+*.tmp
+*.bak
+*.key
+*.pem
+*.p12
+*.pfx
